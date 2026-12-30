@@ -1,0 +1,10 @@
+/build*/
+/cmake-build-*/
+/CMakeUserPresets.json
+/.cache/
+/.idea/
+/.vscode/
+*.user
+*.so
+*.o
+compile_commands.json
