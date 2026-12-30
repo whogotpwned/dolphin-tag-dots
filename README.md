@@ -49,7 +49,7 @@ sudo pacman -S --needed dolphin git base-devel cmake ninja qt6-base qt6-svg \
 
 ```sh
 sudo apt install dolphin git build-essential cmake ninja-build qt6-base-dev \
-  qt6-svg-dev extra-cmake-modules libkf6kio-dev libkf6filemetadata-dev
+  qt6-svg-dev qt6-svg-plugins extra-cmake-modules libkf6kio-dev libkf6filemetadata-dev
 ```
 
 </details>

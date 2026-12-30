@@ -52,7 +52,7 @@ Only add a directory you control to the plugin path. The path must contain `kf6/
 | A tag change takes time to appear | Press **F5**. The plugin watches up to 128 directories with inotify. Mounted filesystems may provide limited notifications. |
 | The build cannot find KF6 or Qt | Install the development packages for Qt 6 and KDE Frameworks 6. Check that the selected Dolphin build uses the same Qt installation. |
 | Metadata tests fail | Set `TMPDIR` to a writable local directory with extended attribute support and retry. |
-| Icon tests fail | Check that the Qt 6 SVG icon engine is installed. On Debian-based systems the runtime plugin is in `libqt6svg6` or the distribution's Qt SVG plugin package. |
+| Icon tests fail | Check that the Qt 6 SVG icon engine is installed. On Debian 13 and Ubuntu 26.04, install [`qt6-svg-plugins`](https://packages.debian.org/trixie/amd64/qt6-svg-plugins/filelist). |
 
 For a plugin loading trace, start the launcher from a terminal with `QT_DEBUG_PLUGINS=1 ~/.local/bin/dolphin-tag-dots`. Search for `dolphintagdots.so`. Remove private paths from any log excerpts before posting them.
 
