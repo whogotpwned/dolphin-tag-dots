@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/whogotpwned/dolphin-tag-dots/actions/workflows/build.yml"><img alt="Build and test" src="https://github.com/whogotpwned/dolphin-tag-dots/actions/workflows/build.yml/badge.svg"></a>
   <a href="docs/installation.md"><img alt="Linux, KDE Frameworks 6" src="https://img.shields.io/badge/Linux-KDE%20Frameworks%206-3979cc"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-298162"></a>
 </p>
