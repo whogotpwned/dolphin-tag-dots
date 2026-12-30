@@ -1,0 +1,13 @@
+#!/bin/sh
+# Dolphin Tag Dots launcher
+set -eu
+plugins="$HOME/.local/lib/dolphin-tag-dots/qt-plugins"
+if [ ! -r "$plugins/kf6/overlayicon/dolphintagdots.so" ]; then
+    echo "Dolphin Tag Dots is missing. Run ./install.sh again." >&2
+    exit 1
+fi
+case ":${QT_PLUGIN_PATH-}:" in
+    *":$plugins:"*) ;;
+    *) export QT_PLUGIN_PATH="$plugins${QT_PLUGIN_PATH:+:$QT_PLUGIN_PATH}" ;;
+esac
+exec dolphin "$@"
